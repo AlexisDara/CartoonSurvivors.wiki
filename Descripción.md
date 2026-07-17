@@ -280,6 +280,7 @@ Las etapas de prueba serán:
 El orden de las pruebas seguirá una metodología incremental, validando primero los sistemas fundamentales y luego incorporando funcionalidades más complejas.
 
 ---
+**Anterior sección:** [Introducción](Introducción)
 
 **Siguiente sección:** [Aportes](Aportes)
 
