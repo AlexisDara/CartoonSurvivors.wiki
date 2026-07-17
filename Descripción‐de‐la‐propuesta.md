@@ -29,7 +29,7 @@ Al comenzar una partida, el jugador seleccionará un personaje y un escenario. U
 
 La interfaz mostrará información relevante para la partida, incluyendo la vida del personaje, el nivel alcanzado, la experiencia acumulada, el tiempo transcurrido desde el inicio de la partida, la cantidad de enemigos eliminados, el oro, las monedas plateadas, las armas obtenidas junto a su nivel y los objetos pasivos.
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -45,7 +45,7 @@ En caso de implementarse las habilidades activas contempladas dentro del alcance
 
 Cuando el jugador suba de nivel o abra un cofre, la selección de recompensas se realizará mediante el mouse, pausando la partida hasta seleccionar una mejora.
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -59,7 +59,7 @@ Cada personaje contará con una probabilidad propia de realizar ataques crítico
 
 A lo largo de la partida podrán obtenerse nuevas armas o mejorar las ya equipadas. Las mejoras permitirán incrementar atributos como el daño, la velocidad de ataque o el alcance.
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -80,7 +80,7 @@ Existirán tres categorías principales de enemigos:
 
 La aparición de jefes supondrá un aumento temporal de la dificultad y ofrecerá mayores recompensas.
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -98,7 +98,7 @@ Las recompensas podrán incluir:
 - Mejoras para armas existentes.
 - Objetos pasivos.
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -110,7 +110,7 @@ Durante la partida podrán obtenerse cofres como recompensa.
 
 Al abrirlos, el jugador recibirá mejoras adicionales para sus armas u objetos pasivos mediante una interfaz específica.
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -127,7 +127,7 @@ Las monedas plateadas podrán utilizarse en la tienda principal para desbloquear
 
 De esta forma, aunque una partida termine en derrota, el jugador conservará parte de su progreso.
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -139,7 +139,7 @@ Cada uno contará con atributos diferenciados y un arma exclusiva.
 
 Una vez desbloqueada, dicha arma podrá ser utilizada por el resto de los personajes.
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -149,7 +149,7 @@ El juego contará inicialmente con dos escenarios diferenciados.
 
 Cada mapa presentará una ambientación propia y un conjunto particular de enemigos.
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -179,7 +179,7 @@ Cuando un jugador sea derrotado, el otro deberá sobrevivir un tiempo determinad
 
 Si ambos son derrotados simultáneamente, la partida finalizará.
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -192,7 +192,7 @@ Una partida podrá finalizar de dos maneras:
 
 Al finalizar se mostrará una pantalla de Game Over con estadísticas de la partida.
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -239,7 +239,7 @@ La distribución podrá modificarse según las necesidades del proyecto.
 9. Apartado audiovisual.
 10. Pruebas y optimización.
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -257,7 +257,7 @@ El objetivo mínimo será permitir partidas cooperativas para dos jugadores medi
 
 Como alcance deseable se evaluará extender el funcionamiento a Internet.
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
