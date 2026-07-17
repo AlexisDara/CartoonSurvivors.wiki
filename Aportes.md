@@ -157,6 +157,6 @@ Además, se desarrollaron bocetos conceptuales mediante herramientas de intelige
 
 ---
 
- **Anterior sección:**[Descripción de la propuesta](Descripción‐de‐la‐propuesta) 
+ **Anterior sección:**[Descripción de la propuesta](Descripción) 
 
  **Volver al inicio:**[Inicio](Home)
