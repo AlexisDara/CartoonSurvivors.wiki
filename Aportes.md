@@ -115,8 +115,13 @@ Durante la etapa de planificación se elaboraron distintos bocetos con el objeti
 
 Las referencias visuales utilizadas incluyen:
 
-- Capturas de **Vampire Survivors**, empleadas para representar la perspectiva cenital, la distribución de la interfaz y el estilo general del juego.
-- Capturas de los menús de cofres y selección de mejoras de **Vampire Survivors**, utilizadas como referencia para el diseño de las interfaces.
+<img width="361" height="229" alt="ap1" src="https://github.com/user-attachments/assets/d88372ff-e8ad-49ce-bfa9-118a12bf9119" />
+
+- Captura de **Vampire Survivors**, empleada para representar la perspectiva cenital, la distribución de la interfaz y el estilo general del juego.
+
+<img width="220" height="201" alt="ap2" src="https://github.com/user-attachments/assets/13dda073-3ece-4ad6-86bb-9b55cbb6e898" />
+
+- Captura de la selección de mejoras de **Vampire Survivors**, utilizada como referencia para el diseño de las interfaces.
 
 Además, se desarrollaron bocetos conceptuales mediante herramientas de inteligencia artificial para visualizar:
 
@@ -152,4 +157,5 @@ Además, se desarrollaron bocetos conceptuales mediante herramientas de intelige
 
 ---
 
- [Descripción de la propuesta](Descripción-de-la-propuesta) |  [Inicio](Home)
+ [Descripción de la propuesta](Descripción‐de‐la‐propuesta) 
+ [Inicio](Home)
