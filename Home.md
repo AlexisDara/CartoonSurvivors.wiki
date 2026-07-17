@@ -25,10 +25,4 @@ Videojuego Roguelite cooperativo desarrollado en Java utilizando LibGDX.
 
 - [Introducción](Introducción)
 - [Descripción de la propuesta](Descripción-de-la-propuesta)
-- [Tácticas de trabajo](Tácticas-de-trabajo)
-- [Modalidad en red](Modalidad-en-red)
-- [Testeo de la modalidad en red](Testeo-de-la-modalidad-en-red)
 - [Aportes](Aportes)
-- [Referencias](Referencias)
-- [Gráfico o boceto](Gráfico-o-boceto)
-- [Aprobación](Aprobación)
