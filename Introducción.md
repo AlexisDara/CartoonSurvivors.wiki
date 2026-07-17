@@ -124,7 +124,6 @@ Corresponde a las funcionalidades adicionales que podrían incorporarse si el ti
 
 ---
 
-## Continuar leyendo
-
 **Siguiente sección:** [Descripción de la propuesta](Descripción-de-la-propuesta)
+
 **Volver al inicio:**[Inicio](Home)
