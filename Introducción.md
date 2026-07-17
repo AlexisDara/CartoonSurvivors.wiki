@@ -29,7 +29,7 @@ Durante cada partida, los jugadores obtendrán experiencia, oro y una baja proba
 
 El jugador comenzará con un personaje predefinido y podrá adquirir nuevos personajes en la tienda utilizando monedas plateadas y cumpliendo determinados requisitos, como completar un nivel específico. Cada personaje contará con un arma propia que se desbloqueará al obtener dicho personaje y, una vez desbloqueada, podrá ser utilizada también por los demás personajes del juego.
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -43,7 +43,7 @@ El proyecto tiene como finalidad aplicar los conocimientos adquiridos durante la
 
 El género Roguelite se caracteriza por combinar desafíos de alta dificultad y derrotas frecuentes con sistemas de progresión permanente, permitiendo que los jugadores conserven determinadas mejoras o recursos entre partidas y generando una sensación de avance constante.
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -57,7 +57,7 @@ El género Roguelite se caracteriza por combinar desafíos de alta dificultad y 
 | **Trello** | Organización y seguimiento de tareas |
 | **Tiled** | Diseño y edición de mapas |
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -100,7 +100,7 @@ Corresponde a las funcionalidades indispensables para considerar el proyecto fun
 - Contador del tiempo de supervivencia.
 - HUD básico con la vida y el nivel del jugador.
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -110,7 +110,7 @@ Incluye las funcionalidades que se espera implementar una vez completado el alca
 
 *(Aquí copiaría exactamente todas las listas del documento: jugabilidad, personajes, enemigos, equipamiento, escenarios, interfaz y apartado audiovisual.)*
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
@@ -120,7 +120,7 @@ Corresponde a las funcionalidades adicionales que podrían incorporarse si el ti
 
 *(Aquí copiaría exactamente la sección "Alcance deseable" del documento.)*
 
-<p align="right"><a href="#índice">⬆ Volver al índice</a></p>
+<p align="right"><a href="#índice"> Volver al índice</a></p>
 
 ---
 
