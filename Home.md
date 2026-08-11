@@ -1,5 +1,5 @@
 <div align="center">
-  ![Escudo de la Escuela](https://github.com/AlexisDara/CartoonSurvivors/blob/master/imagenes/logo_colegio.png)
+  <img src="https://github.com/AlexisDara/CartoonSurvivors/raw/master/imagenes/logo_colegio.png" alt="Escudo de la Escuela">
 </div>
 
 **Fecha:** 23/06/26 
