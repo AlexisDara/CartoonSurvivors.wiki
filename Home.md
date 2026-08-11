@@ -1,6 +1,6 @@
 # Escuela Técnica N° 35 D.E. 18 Ing. Eduardo Latzina
 
-![Logo Escuela Técnica](ruta/de/tu/imagen/logo.png)
+![Logo Escuela Técnica](imagenes/logo_colegio.png)
 
 **Fecha:** 23/06/26
 
