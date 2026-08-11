@@ -461,19 +461,19 @@ Este videojuego fue tomado como referencia para las siguientes mecánicas:
 
 # Gráfico o boceto
 
-![Gameplay Vampire Survivors](imagenes/gameplay-vs.png)
+![Gameplay Vampire Survivors](https://github.com/AlexisDara/CartoonSurvivors/blob/master/imagenes/ap1.png)
 Referencia visual utilizada para representar la perspectiva cenital, la distribución de la interfaz y el estilo general de juego. Fuente: “Vampire Survivors” (referencia externa).
 
-![Menú Level Up](imagenes/levelup-vs.png)
+![Menú Level Up](https://github.com/AlexisDara/CartoonSurvivors/blob/master/imagenes/ap2.png)
 Referencia visual utilizada para saber cómo van a ser aproximadamente los menús de los cofres o subidas de nivel. Fuente: “Vampire Survivors” (fuente externa).
 
-![Boceto Menú Principal](imagenes/menu-principal.png)
+![Boceto Menú Principal](https://github.com/AlexisDara/CartoonSurvivors/blob/master/imagenes/ap3.png)
 Boceto del menú principal realizado con IA
 
-![Boceto HUD](imagenes/boceto-hud.png)
+![Boceto HUD](https://github.com/AlexisDara/CartoonSurvivors/blob/master/imagenes/ap4.png)
 Boceto del HUD superior hecho con IA, es un aproximado de cómo queremos que quede pero no es el definitivo, faltan agregar cosas a este, como una barra de XP y un inventario con las armas y objetos pasivos.
 
-![Boceto Gameplay](imagenes/boceto-gameplay.png)
+![Boceto Gameplay](https://github.com/AlexisDara/CartoonSurvivors/blob/master/imagenes/ap5.png)
 Boceto de cómo se podría ver el juego una vez realizados los diseños del personaje, enemigos y mapa (foto generada con IA).
 
 ---
