@@ -1,4 +1,4 @@
-# Escuela Técnica N° 35 D.E. 18 Ing. Eduardo Latzina
+![alt](url)# Escuela Técnica N° 35 D.E. 18 Ing. Eduardo Latzina
 
 ![Logo Escuela Técnica](https://github.com/AlexisDara/CartoonSurvivors/blob/master/imagenes/logo_colegio.png)
 
@@ -238,7 +238,7 @@ Pruebas incrementales: Conexión, Movimiento, Enemigos, Combate, Progresión, Co
 
 **Referencias:** "Vampire Survivors" y "Megabonk".
 
-![Referencia Visual](ruta/de/imagen/referencia.png)
+![Referencia Visual](https://github.com/AlexisDara/CartoonSurvivors/blob/master/imagenes/ap1.png)
 
 ---
 
