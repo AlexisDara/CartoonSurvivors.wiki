@@ -12,60 +12,60 @@
 
 ---
 
-1 Introducción	3
-1.1 Objetivo	4
-Tecnologías a utilizar	4
-1.2.1 Alcance mínimo	4
-Jugabilidad	4
-Personajes	5
-Enemigos	5
-Equipamiento	5
-Escenarios	5
-Interfaz	5
-1.2.2 Alcance esperable	5
-Jugabilidad	5
-Personajes	6
-Enemigos	6
-Equipamiento	7
-Escenarios	7
-Interfaz	7
-Apartado audiovisual	7
-1.2.3 Alcance deseable	7
-Personajes	7
-Escenarios	7
-Jugabilidad	8
-Equipamiento	8
-Enemigos	8
-Interfaz	8
-2. Descripción de la propuesta	8
-Movimiento y controles	8
-Sistema de combate	9
-Enemigos y oleadas	9
-Experiencia y subida de nivel	10
-Objetos pasivos y cofres	10
-Recursos y progresión permanente	10
-Personajes	10
-Escenarios	11
-Modo multijugador cooperativo	11
-Finalización de la partida	12
-2.1 Tácticas de trabajo	12
-Metodología de desarrollo	12
-Herramientas de trabajo	12
-Organización de tareas	12
-División inicial de tareas	12
-Priorización del alcance	13
-Planificación por etapas	13
-2.2 Modalidad en red	13
-2.3 Testeo de la modalidad en red	14
-3 Aportes	15
-Modo multijugador cooperativo	15
-Compra de cofres distribuidos por el mapa	15
-Selección de recompensas	15
-Habilidades activas	15
-Identidad propia de los personajes	15
-Referencias:	16
-Gráfico o boceto	17
-4 Aprobación	19
+- [1 Introducción](#1-introducción)
+  - [1.1 Objetivo](#11-objetivo)
+    - [Tecnologías a utilizar](#tecnologías-a-utilizar)
+  - [1.2.1 Alcance mínimo](#121-alcance-mínimo)
+    - [Jugabilidad](#jugabilidad)
+    - [Personajes](#personajes)
+    - [Enemigos](#enemigos)
+    - [Equipamiento](#equipamiento)
+    - [Escenarios](#escenarios)
+    - [Interfaz](#interfaz)
+  - [1.2.2 Alcance esperable](#122-alcance-esperable)
+    - [Jugabilidad](#jugabilidad-1)
+    - [Personajes](#personajes-1)
+    - [Enemigos](#enemigos-1)
+    - [Equipamiento](#equipamiento-1)
+    - [Escenarios](#escenarios-1)
+    - [Interfaz](#interfaz-1)
+    - [Apartado audiovisual](#apartado-audiovisual)
+  - [1.2.3 Alcance deseable](#123-alcance-deseable)
+    - [Personajes](#personajes-2)
+    - [Escenarios](#escenarios-2)
+    - [Jugabilidad](#jugabilidad-2)
+    - [Equipamiento](#equipamiento-2)
+    - [Enemigos](#enemigos-2)
+    - [Interfaz](#interfaz-2)
+- [2. Descripción de la propuesta](#2-descripción-de-la-propuesta)
+  - [Movimiento y controles](#movimiento-y-controles)
+  - [Sistema de combate](#sistema-de-combate)
+  - [Enemigos y oleadas](#enemigos-y-oleadas)
+  - [Experiencia y subida de nivel](#experiencia-y-subida-de-nivel)
+  - [Objetos pasivos y cofres](#objetos-pasivos-y-cofres)
+  - [Recursos y progresión permanente](#recursos-y-progresión-permanente)
+  - [Personajes](#personajes-3)
+  - [Escenarios](#escenarios-3)
+  - [Modo multijugador cooperativo](#modo-multijugador-cooperativo)
+  - [Finalización de la partida](#finalización-de-la-partida)
+  - [2.1 Tácticas de trabajo](#21-tácticas-de-trabajo)
+    - [Metodología de desarrollo](#metodología-de-desarrollo)
+    - [Herramientas de trabajo](#herramientas-de-trabajo)
+    - [Organización de tareas](#organización-de-tareas)
+    - [División inicial de tareas](#división-inicial-de-tareas)
+    - [Priorización del alcance](#priorización-del-alcance)
+    - [Planificación por etapas](#planificación-por-etapas)
+  - [2.2 Modalidad en red](#22-modalidad-en-red)
+  - [2.3 Testeo de la modalidad en red](#23-testeo-de-la-modalidad-en-red)
+- [3 Aportes](#3-aportes)
+  - [Modo multijugador cooperativo](#modo-multijugador-cooperativo-1)
+  - [Compra de cofres distribuidos por el mapa](#compra-de-cofres-distribuidos-por-el-mapa)
+  - [Selección de recompensas](#selección-de-recompensas)
+  - [Habilidades activas](#habilidades-activas)
+  - [Identidad propia de los personajes](#identidad-propia-de-los-personajes)
+- [Referencias:](#referencias)
+- [Gráfico o boceto](#gráfico-o-boceto)
+- [4 Aprobación](#4-aprobación)
 
 ---
 
